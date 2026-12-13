@@ -50,7 +50,7 @@ services:
   ollama:
     # Local LLM + embedding runtime on the host's NVIDIA GPU. Opt-in profile so machines
     # without a GPU can still run the stack with fake providers: `docker compose --profile llm up`.
-    image: ollama/ollama:0.40.14@sha256:ebaef4f4c5d93660e1f25f8ad085a112f51ccfb0e8458073e71793959dba91c9
+    image: ollama/ollama:0.40.21@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
     profiles: ["llm"]
     ports:
       - "11434:11434"
